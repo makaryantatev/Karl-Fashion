@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: 0.3s all;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+.details{
+    width: 80%;
+    margin: 100px auto;
+    display: flex;
+    justify-content: space-between;
+}
+.colorDiv{
+    width: 11%;
+    height: 25px;
+}
+.colorsDiv{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.detailDiv1{
+    width: 20%;
+    margin-top: 50px;
+}
+.detailDiv2{
+    width: 80%;
+}
+.rc-slider-handle {
+    background-color: #fff !important;
+    border: 2px solid #6366f1 !important;
+}

@@ -1,0 +1,102 @@
+[
+    {
+        "image": "/image/product-1.jpg",
+        "categor": "woman",
+        "id": 1,
+        "price": 39.90,
+        "name": "White Blazer Set",
+        "size" : ["XS", "S", "M", "L", "XL", "XXL"],
+        "color": ["#d7d7d7", "#fd4f4f", "#fcf29c", "#8fc99c", "#bc83b1", "#9ee7f4"],
+        "inStock": true
+    },
+    {
+        "image": "/image/product-2.jpg",
+        "categor": "woman",
+        "id": 2,
+        "price": 39.90,
+        "name": "Casual Graphic Tee Look",
+        "size" : ["S", "M", "XL", "XXL"],
+        "color": ["#d7d7d7","#bc83b1", "#9ee7f4"],
+        "inStock": true
+    },
+    {
+        "image": "/image/product-3.jpg",
+        "categor": "woman",
+        "id": 3,
+        "price": 39.90,
+        "name": "Homegirl Street Style",
+        "size" : ["XS", "S", "M", "L"],
+        "color": ["#d7d7d7", "#fd4f4f"],
+        "inStock": true
+    },
+    {
+        "image": "/image/product-6.jpg",
+        "categor": "man",
+        "id": 4,
+        "price": 39.90,
+        "name" : "Modern Grey Blazer Style",
+        "size" : ["XS", "L", "XL", "XXL"],
+        "color": ["#fcf29c", "#8fc99c", "#bc83b1", "#9ee7f4"],
+        "inStock": true
+    },
+    {
+        "image": "/image/product-5.jpg",
+        "categor": "accessories",
+        "id": 5,
+        "price": 39.90,
+        "name": "Turquoise Deep V Jumpsuit",
+        "size" : ["XS", "S", "XL", "XXL"],
+        "color": ["#fd4f4f", "#8fc99c", "#bc83b1"],
+        "inStock": true
+    },
+    {
+        "image": "/image/product-4.jpg",
+        "categor": "shoese",
+        "id": 6,
+        "price": 39.90,
+        "name": "Soft Beige Casual Outfit",
+        "size" : ["M", "XXL"],
+        "color": ["#8fc99c", "#9ee7f4"],
+        "inStock": true
+    },
+    {
+        "image": "/image/product-6.jpg",
+        "categor": "kids",
+        "id": 7,
+        "price": 39.90,
+        "name": "Modern Grey Blazer Style",
+        "size" : ["XS", "S", "M", "L", "XL", "XXL"],
+        "color": ["#d7d7d7", "#fd4f4f", "#fcf29c", "#8fc99c", "#bc83b1", "#9ee7f4"],
+        "inStock": true
+    },
+    {
+        "image": "/image/product-7.jpg",
+        "categor": "woman",
+        "id": 8,
+        "price": 39.90,
+        "name": "Modern Grey Blazer Style",
+        "size" : ["XS", "XL", "XXL"],
+        "color": ["#fcf29c", "#bc83b1", "#9ee7f4"],
+        "inStock": true
+    },
+    {
+        "image": "/image/product-8.jpg",
+        "categor": "woman",
+        "id": 9,
+        "price": 39.90,
+        "name": "Modern Grey Blazer Style",
+        "size" : ["XS", "M", "XL"],
+        "color": ["#8fc99c", "#fd4f4f"],
+        "inStock": true
+    },
+    {
+        "image": "/image/product-9.jpg",
+        "categor": "woman",
+        "id": 10,
+        "price": 39.90,
+        "name": "Modern Grey Blazer Style",
+        "size" : ["S", "M", "L"],
+        "color": ["#d7d7d7", "#bc83b1", "#9ee7f4", "#fcf29c"],
+        "inStock": true
+    }
+]

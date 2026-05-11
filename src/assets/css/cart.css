@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+.cartSec{
+    width: 80%;
+    margin: 100px auto;
+}
+.cartDiv1{
+    padding: 10px 30px 10px 10px;
+    background-color: #eceef1;
+    display: flex;
+    justify-content: space-between;
+}
+.cartDiv1 div{
+    width: 30%;
+    justify-content: space-between;
+    display: flex;
+    font-size: 14px;
+    font-weight: 600;
+}
+.detailsDiv{
+    display: flex;
+    justify-content: center;
+    padding: 10px 30px 10px 10px;
+    align-items: center;
+}
+.detailsDiv img{
+    width: 10%;
+}
+.prices{
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+}
+.prices div{
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    background-color: #f6f6f6;
+    height: 25px;
+    font-size: 16px;
+}
+.prices button{
+    background-color: #f6f6f6;
+    cursor: pointer;
+    height: 25px;
+    width: 80px;
+    border: 0;
+    font-weight: 700;
+    font-size: 18px;
+}
+.prices p {
+    font-size: 16px;
+}
+.buttonsDiv{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+.buttonsDiv div:nth-child(1){
+    width: 50%;
+}
+.buttonsDiv div:nth-child(2){
+    width: 50%;
+    display: flex;
+    justify-content: end;
+}
+.buttonsDiv div:nth-child(2) button{
+    width: 25%;
+    font-size: 14px;
+    font-weight: 700;
+    height: 55px;
+    text-transform: uppercase;
+}
+.buttonsDiv div:nth-child(1) button:nth-child(1){
+    width: 50%;
+    border: 2px solid black;
+    font-size: 14px;
+    font-weight: 700;    
+    height: 55px;
+    background-color: white;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.buttonsDiv div:nth-child(1) button:nth-child(1):hover{
+    background-color: #ff084e;
+    color: white;
+    border-color: #ff084e;
+}
+.buttonsDiv div:nth-child(2) button:nth-child(1){
+    background-color: white;
+    color: #7a7a7a;
+    border: 2px solid #f4f2f8;
+    margin-right: 10px;
+    transition: 0.5s;
+}
+.buttonsDiv div:nth-child(2) button:nth-child(1):hover{
+    background-color: #ff084e;
+    color: white;
+}
+.buttonsDiv div:nth-child(2) button:nth-child(2){
+    background-color: #f4f2f8;
+    color: #7a7a7a;
+    border: 2px solid #f4f2f8;
+}
+
+
+.payDivs{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+.payDivs .pDiv1{
+    width: 39%;
+}
+.payDivs .pDiv2, .pDiv3{
+    width: 29%;
+}
+.inpDivs{
+    display: flex;
+    justify-content: space-between;
+}
+.inpDivs div{
+    margin-bottom: 20px;
+}
+.inpDivs p, .inpDivs label{
+    font-size: 15px !important;
+    font-weight: 400 !important;
+}
+.payDivs div:nth-child(1) p:first-of-type{
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.payDivs p:nth-child(2){
+    color: #7a7a7a;
+    font-size: 15px;
+    font-weight: 400;
+    margin-top: 5px;
+}
+.payDivs input[type="text"]{
+    width: 70%;
+    height: 52px;
+    border: none;
+    background-color: #f4f2f8;
+    padding: 0 30px;
+    font-size: 12px;
+}
+.payDivs .apply{
+    width: 120px;
+    height: 52px;
+    border: none;
+    text-transform: uppercase;
+    background-color: #ff084e;
+    padding: 0 30px;
+    font-size: 14px;;
+    color: #fff;
+    font-weight: 700;
+    transform: translate(0, 1px);
+}
+.cartTotal{
+    width: 100%;
+    background-color: #f4f2f8;
+    padding: 30px;
+}
+.pDiv3 button{
+    width: 100%;
+    height: 60px;
+    background-color: #ff084e;
+    border-radius: 0;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 700;
+    line-height: 60px;
+    padding: 0;
+    border:2px solid #ff084e;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.pDiv3 button:hover{
+    background-color: #7a7a7a;
+    border-color: #7a7a7a;
+}
+.cartTotal div{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+.cartTotal p{
+    font-size: 16px !important;
+    font-weight: normal !important;
+    text-transform: none !important;
+}

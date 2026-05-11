@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: 0.3s all;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+.section4{
+    margin-top: 50px;
+    width: 100%;
+    height: 80vh;
+    background-image: url(https://preview.colorlib.com/theme/karl/img/bg-img/bg-5.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.section4 button{
+    padding: 13px 30px;
+    border: 3px solid white;
+    background-color: transparent;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: 0.5s all;
+    margin-top: 20px;
+}
+.section4 button:hover{
+    background-color: red;
+    border: 3px solid red;
+}
+.section4 p:nth-child(1){
+    font-size: 50px;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.section4 p:nth-child(1)::after{
+    content: 'HOT';
+    color: white;
+    font-size: 12px;
+    background-color: #ff084e;
+    display: inline-block;
+    padding: 2px 5px;
+    font-weight: 500;
+    position: absolute;
+    left: 5px;
+    top: -30px;
+}
+
+.section4 p:nth-child(1)::before{
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-bottom: 10px solid #ff084e;
+    border-right: 10px solid transparent;
+    left: 5px;
+    top: -12px;
+    transform: rotate(90deg);
+}
+
+
+
+.section4 p:nth-child(2){
+    font-size: 15px;
+    color: white;
+    font-weight: 500;
+}
+.priceP {
+    font-size: 27px;
+    color: white;
+    font-weight: 500;
+    margin-top: 20px;
+}
+.priceP span:nth-child(1){
+    margin-right: 10px;
+}
+.priceP span:nth-child(2){
+    color: #ff084e; 
+    text-decoration: line-through;
+}
+
+.divSec4{
+    width: 35%;
+    height: auto;
+    padding: 90px 40px 60px 40px;
+    background-color: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    right: 15%;
+    bottom: 15%;
+}

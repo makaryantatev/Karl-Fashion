@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+nav{
+    width: 100%;
+    background-color: #333333;
+    display: flex;
+    justify-content: space-between;
+}
+nav img{
+    width: auto;
+    height: 30px;
+}
+.nav-div1{
+    display: flex;
+}
+.logo-span{
+    padding: 13px 20px;
+}
+.karl-span{
+    gap: 10px;
+    padding: 18px 42px;
+    background-color: #222222;
+    border-left: 1px solid rgb(64, 64, 64);
+    font-size: 16px;
+    color: #9b9b9b;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+.nav-div2{
+    display: flex;
+}
+.nav-div2 span{
+    display: block;
+    display: flex;
+    align-content: center;
+    align-items: center;
+    border-left: 1px solid rgb(69, 69, 69);
+    height: 100%;
+    padding: 0 18px;
+    font-size: 23px;
+    color: #9b9b9b;
+    transition: 0.3s all;
+}
+.nav-div2 span:hover{
+    color: white;
+    background-color: rgb(36, 36, 36);
+}
+.cart{
+    background-color: #7ac54d;
+    color: white !important;
+}
+#scrollUp {
+    position: fixed;
+    z-index: 2147483647;
+    background-color: #ff084e;
+    border-radius: 0;
+    bottom: 0;
+    box-shadow: 0 2px 6px 0 rgba(0, 0, 0, 0.3);
+    color: #fff;
+    font-size: 24px;
+    height: 40px;
+    line-height: 40px;
+    right: 60px;
+    text-align: center;
+    width: 40px;
+}

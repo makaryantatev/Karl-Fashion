@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+.sc1 {
+    display: flex;
+    position: relative;
+}
+
+.scDiv1 {
+    background-image: url(https://preview.colorlib.com/theme/karl/img/bg-img/bg-2.jpg);
+}
+
+.scDiv2 {
+    background-image: url(https://preview.colorlib.com/theme/karl/img/bg-img/bg-3.jpg);
+}
+
+.sc1Div {
+    width: 50%;
+    height: 80vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.sc1Div::after{
+    position: absolute;
+    content: '';
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    background-color: #ff084ea3;
+    opacity: 0;
+    transition: 0.7s all;
+}
+.sc1Div:hover::after{
+    opacity: 1;
+}
+.sc1Div div p:first-of-type{
+    font-size: 15px;
+}
+
+.sc1Div div p:nth-child(2){
+    font-size: 100px;
+}
+.sc1textDiv{
+    position: absolute;
+    z-index: 3;
+    top: 30%;
+    left: 10%;
+}
+.sc1Div button{
+    padding: 13px 30px;
+    border: 3px solid white;
+    background-color: transparent;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.5s all;
+}
+.sc1Div button:hover{
+    background-color: red;
+    border: 3px solid red;
+}

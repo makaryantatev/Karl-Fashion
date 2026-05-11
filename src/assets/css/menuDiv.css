@@ -1,0 +1,200 @@
+/* App.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+}
+
+body.menu-open::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  pointer-events: none;
+}
+
+/* Menu styles */
+.menuDiv {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 100vh;
+  background: white;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  z-index: 10000;
+  transform: translateX(-300px);
+  transition: transform 0.3s ease;
+  /* padding: 20px; */
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+.menuDiv.open {
+  transform: translateX(0);
+}
+
+.menuDiv nav ul {
+  list-style: none;
+  margin-top: 50px;
+}
+
+.menuDiv nav ul li {
+  margin-bottom: 20px;
+}
+
+.menuDiv nav ul li a {
+  color: #333;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  transition: color 0.3s;
+  display: block;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.menuDiv nav ul li a:hover {
+  background: #f0f0f0;
+  color: #007bff;
+}
+
+/* Main content */
+.site {
+  position: relative;
+  z-index: 1;
+  transition: transform 0.3s ease;
+  min-height: 100vh;
+  background: white;
+}
+
+.site.move {
+  transform: translateX(300px);
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 9;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.overlay.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+/* Header button */
+header button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-right: 20px;
+}
+
+header button:hover {
+  background: #0056b3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .menuDiv {
+    width: 250px;
+  }
+  
+  .site.move {
+    transform: translateX(250px);
+  }
+}
+
+
+.closeMenu{
+    width: 15%;
+    height: 5%;
+    background-color: #333333;
+    float: right;
+    text-align: center;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+}
+.menuDiv h1{
+    font-size: 17px;
+    margin: 20px 0 20px 10px;
+}
+.inputDivs{
+    display: flex;
+    justify-content: space-between;
+    padding: 13px 10px;
+    border-bottom: 1px solid rgb(200, 200, 200);
+    color: #333;
+}
+.inputDivs .arrow{
+    color: gray;
+    cursor: pointer;
+    transition: transform 0.5s ease;
+}
+.menuDivs .inputDivs:first-of-type{
+    border-top: 1px solid rgb(200, 200, 200);
+}
+.inputDivs.open .arrow{
+    transform: rotate(180deg);
+}
+.openedInputs {
+    padding-top: 10px;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.5s ease, opacity 0.5s ease;
+}
+.openedInputs div{
+    padding: 8px 20px;
+    border-bottom: 1px solid rgb(200, 200, 200);
+    color: #333;
+}
+.openedInputs.open{
+    max-height: 500px;
+    opacity: 1;
+}
+
+
+
+.inputDivs input[type="checkbox"],
+.openedInputs input[type="checkbox"]{
+    -webkit-appearance: none;
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    border: 1px solid #6d6d6d;
+    border-radius: 3px;
+    background: #fff;
+    margin-right: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+.inputDivs input[type="checkbox"]:checked,
+.openedInputs input[type="checkbox"]:checked{
+    background-color: #ff084e;
+    border-color: #ff084e;
+}
